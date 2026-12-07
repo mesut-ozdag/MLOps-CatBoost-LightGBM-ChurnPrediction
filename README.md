@@ -1,6 +1,6 @@
 # MLOps Geliştirme — CatBoost / LightGBM / MLflow
 
-Bu klasörde kullanıcı tarafından sağlanan `Churn_Modelling.csv`, Türkçe açıklamalı Jupyter Notebook, önceden gerçek CatBoost/LightGBM çalıştırmalarıyla elde edilmiş sonuçlar ve teknik rapor bulunur.
+Bu klasörde kullanıcı tarafından sağlanan `Churn_Modelling.csv`, açıklamalı Jupyter Notebook, önceden gerçek CatBoost/LightGBM çalıştırmalarıyla elde edilmiş sonuçlar ve teknik rapor bulunur.
 
 ## Çalıştırma
 1. JupyterLab/Notebook'u bu klasörde açın.
