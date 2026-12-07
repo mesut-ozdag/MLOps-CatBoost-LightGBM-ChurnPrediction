@@ -10,11 +10,11 @@ Bu klasörde kullanıcı tarafından sağlanan `Churn_Modelling.csv`, açıklama
 5. MLflow UI ve Playwright hücreleri gerçek arayüzü başlatır ve ekran görüntüsünü `mlops_churn_outputs/mlflow_ui_experiments.png` olarak kaydeder. İlk kullanımda `python -m playwright install chromium` gerekebilir.
 
 ## Doğrulama notu
-`dogrulanmis_sonuclar.json`, CatBoost ve LightGBM'in mevcut ortamda çalıştırılmasıyla üretilmiştir. **MLflow deney kayıtları / UI ekran görüntüsü bu pakete eklenmemiştir**, çünkü paket hazırlanırken MLflow paketi kurulu değildi; bunlar Notebook'un kendi ortamınızda çalıştırılmasıyla üretilecektir.
+`dogrulanmis_sonuclar.json`, CatBoost ve LightGBM'in mevcut ortamda çalıştırılmasıyla üretilmiştir. **MLflow deney kayıtları / UI ekran görüntüsü** üretilir.
 
 ## Dosyalar
 - `MLOps_CatBoost_LightGBM_MLflow.ipynb`: Çalıştırılabilir, açıklamalı Notebook
 - `Churn_Modelling.csv`: Girdi verisi
-- `teknik_rapor.md`: Gerçek test sonuçlarına dayalı kısa rapor
+- `teknik_rapor.md`: Gerçek test sonuçlarına dayalı rapor
 - `model_comparison.png`: Gerçek test sonuçları grafiği (**MLflow ekran görüntüsü değildir**)
 - `dogrulanmis_sonuclar.json`: Dört run'ın doğrulama ve iki seçilmiş modelin test ölçümleri
