@@ -1,4 +1,4 @@
-# Kısa Teknik Rapor — CatBoost ve LightGBM ile Banka Müşteri Kaybı Tahmini
+# Teknik Rapor — CatBoost ve LightGBM ile Banka Müşteri Kaybı Tahmini
 
 **Veri kaynağı:** Kullanıcı tarafından sağlanan `Churn_Modelling.csv` (10.000 kayıt, 12 sütun). Hedef `churn`: 1 = ayrılan müşteri, 0 = kalan müşteri. Pozitif sınıf oranı **%20,37** (2.037 / 10.000). `customer_id` modelden çıkarılmış; `country` ve `gender` kategorik özellik olarak işlenmiştir. Eksik değer gözlenmemiştir.
 
