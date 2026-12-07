@@ -8,7 +8,7 @@
 - CatBoost ve LightGBM için **ikişer hiperparametre yapılandırması** denenmiştir. Kategorik değişkenler her algoritmanın yerel desteğiyle işlenmiştir.
 - Karar eşiği 0,20–0,80 aralığında 0,01 adım ile **yalnızca doğrulama** kümesinde F1-score'u maksimize edecek biçimde seçilmiştir. Eşik seçimi test kümesinde yapılmamıştır.
 - Her model ailesinin en iyi ayarı doğrulama F1'ine göre seçilmiştir; iki seçilmiş model test kümesinde bir kez raporlanmıştır.
-- **Not:** Bu rapordaki skorlar iki modelin gerçekten çalıştırılmasıyla ölçülmüştür. MLflow kayıtları ve arayüz ekran görüntüsü, Notebook MLflow kurulu bir ortamda çalıştırıldığında oluşturulacaktır; bu çalışma ortamında MLflow paketi kurulu olmadığı için henüz oluşmamıştır.
+- **Not:** Bu rapordaki skorlar iki modelin gerçekten çalıştırılmasıyla ölçülmüştür. MLflow kayıtları ve arayüz ekran görüntüsü, Notebook MLflow kurulu bir ortamda çalıştırıldığında oluşturulacaktır.
 
 ## Sonuçlar (bağımsız test kümesi)
 
